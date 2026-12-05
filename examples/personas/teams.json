@@ -1,0 +1,8 @@
+[
+  {
+    "name": "team-a",
+    "description": "Example backend team: TypeScript, Jest, REST APIs",
+    "repos": ["your-org/your-repo"],
+    "personas": ["example-reviewer"]
+  }
+]
